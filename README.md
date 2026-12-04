@@ -2,6 +2,8 @@
 
 SDK Node.js independen untuk perangkat yang Anda miliki atau diizinkan kelola. Kandidat `1.4.0-rc.1` menyediakan SDK JavaScript dan deklarasi TypeScript. Gunakan Node.js 18 atau yang lebih baru.
 
+Untuk mulai membaca data router, lihat [panduan OID](docs/OID_READ_GUIDE.md). Panduan itu memuat build yang diuji, nama objek, atribut, dan contoh hasil baca untuk dashboard.
+
 ## Kompatibilitas dan aset lokal
 
 SDK memuat dua aset firmware dari folder lokal saat `login()` dipanggil. Gunakan salinan asli `encrypt.js` dan `tpEncrypt.js` dari firmware TP-Link yang boleh Anda gunakan. Kandidat ini memverifikasi SHA-256 kedua file untuk build `0.9.1 4.17 v0001.0 Build 201124 Rel.64328n` sebelum membuka koneksi login. File yang hilang atau berbeda menghasilkan `TPLINK_FIRMWARE_ASSETS`. Untuk build lain, verifikasi kompatibilitas sebelum penggunaan.
