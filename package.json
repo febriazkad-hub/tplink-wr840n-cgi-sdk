@@ -1,0 +1,20 @@
+{
+  "name": "tplink-wr840n-cgi",
+  "version": "1.4.0-rc.1",
+  "description": "Independent Node.js SDK for administering a compatible TP-Link TL-WR840N using locally supplied firmware assets",
+  "main": "lib/client.js",
+  "types": "lib/client.d.ts",
+  "files": [
+    "lib/client.js",
+    "lib/client.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/client.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
